@@ -1,0 +1,9 @@
+<testsuite tests="7" failures="0">
+  <testcase classname="calculator" name="addition"/>
+  <testcase classname="calculator" name="subtraction"/>
+  <testcase classname="calculator" name="multiplication"/>
+  <testcase classname="calculator" name="division"/>
+  <testcase classname="calculator" name="modulus"/>
+  <testcase classname="calculator" name="zero_addition"/>
+  <testcase classname="calculator" name="divide_by_zero"/>
+</testsuite>
